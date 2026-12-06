@@ -1,4 +1,4 @@
-![PhishGuard AI](assets/project-banner-motion-v5.svg)
+![PhishGuard AI](assets/phishguard-security-v6.svg)
 
 # PhishGuard AI
 
