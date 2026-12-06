@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="PhishGuard AI — email classification prototype"><title>PhishGuard AI — email classification prototype</title>
+<defs><clipPath id="shield"><path d="M957 55 L1071 95 V172 Q1071 232 957 270 Q843 232 843 172 V95 Z"/></clipPath></defs>
+<rect x="1" y="1" width="1198" height="318" rx="14" fill="#101B21" stroke="#2B454A" stroke-width="2"/>
+<path d="M0 18H1200M0 302H1200" stroke="#163C3D"/>
+<rect x="48" y="34" width="220" height="30" rx="5" fill="#173C39"/><text x="62" y="54" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#6EE7B7">CYBERSECURITY / ML</text>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="48" y="128" font-size="61" font-weight="700" fill="#F1F5F9">PhishGuard <tspan fill="#5EEAD4">AI</tspan></text>
+<text x="50" y="175" font-size="22" fill="#CBD5E1">Machine learning for suspicious email detection.</text>
+<text x="50" y="208" font-size="17" fill="#8DA4AA">TF-IDF  ·  Logistic Regression  ·  Flask</text>
+</g>
+<g font-family="Consolas,monospace" font-size="15">
+<rect x="48" y="244" width="588" height="41" rx="6" fill="#0A1419" stroke="#285B58"/>
+<circle cx="67" cy="264" r="4" fill="#6EE7B7"/><text x="81" y="269" fill="#B0D6CB">email text  →  vectorizer  →  classification<tspan fill="#5EEAD4"> _<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.4s" repeatCount="indefinite"/></tspan></text>
+</g>
+<path d="M957 55 L1071 95 V172 Q1071 232 957 270 Q843 232 843 172 V95 Z" fill="#142A2E" stroke="#5EEAD4" stroke-width="3"/>
+<g stroke="#2C5659" fill="none" stroke-width="1.2"><circle cx="957" cy="157" r="133" stroke-dasharray="4 8"/><path d="M784 157H843M1071 157H1130M957 21V55M957 270V296"/><circle cx="784" cy="157" r="4" fill="#38BDF8"/><circle cx="1130" cy="157" r="4" fill="#38BDF8"/></g>
+<g clip-path="url(#shield)"><rect x="843" y="95" width="228" height="55" fill="#2DD4BF" opacity=".12"><animate attributeName="y" values="60;245;60" dur="4s" repeatCount="indefinite"/></rect><path d="M843 95H1071" stroke="#5EEAD4" stroke-width="2"><animateTransform attributeName="transform" type="translate" values="0 -35;0 155;0 -35" dur="4s" repeatCount="indefinite"/></path></g>
+<rect x="900" y="122" width="114" height="76" rx="10" fill="#0B1C21" stroke="#80E7D4" stroke-width="2"/><path d="M904 130 L957 165 L1010 130" stroke="#80E7D4" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M904 190 L938 155M1010 190L976 155" stroke="#3A716D" stroke-width="1.2"/>
+<circle cx="1016" cy="204" r="15" fill="#173C39" stroke="#5EEAD4"/><path d="M1009 204 L1014 209 L1024 199" stroke="#5EEAD4" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="957" y="310" fill="#6D9393" font-family="Consolas,monospace" font-size="12" text-anchor="middle" letter-spacing="2">ACADEMIC PROTOTYPE</text></svg>
